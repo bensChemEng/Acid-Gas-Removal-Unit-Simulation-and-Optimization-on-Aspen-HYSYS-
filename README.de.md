@@ -6,12 +6,11 @@
 
 - [Übersicht](#übersicht)
 - [Zielsetzung](#zielsetzung)
-- [Fließbild](#fließbild)
+- [Fließschema](#Fließschema)
 - [Vorgehensweise](#vorgehensweise)
 - [Sicherheitsprüfungen](#sicherheitsprüfungen)
-- [Wichtigste Ergebnisse](#wichtigste-ergebnisse)
-- [Tools](#tools)
-- [Anmerkungen](#anmerkungen)
+- [Zentrales Ergebnis](#zentrales-ergebnis)
+- [Hinweise](#hinweise)
 
 ## Übersicht
 Anhand des anlagenspezifischen Datenblatts wurde ein vollständiges HYSYS®-basiertes numerisches Modell der CO₂-Abtrennungsanlage (AGRU) von Rhourde-Nouss (Südosten Algeriens) entwickelt, die Teil einer zentralen Aufbereitungsanlage (Central Processing Facility) für die Erdgasbehandlung ist.
