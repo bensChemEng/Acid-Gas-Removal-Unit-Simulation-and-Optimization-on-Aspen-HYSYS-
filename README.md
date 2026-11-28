@@ -15,6 +15,17 @@ Meet the 2 mol% CO₂ sales gas specification at the Rhourde Nouss Central Proce
   <em>Figure 1: Rhourde-Nouss's Solved and Optimized Acid Gas Removal Unit Flowsheet.</em>
 </p>
 
+## Contents
+
+- [Overview](#overview)
+- [Objective](#objective)
+- [Floswheet](#flowsheet)
+- [Approach](#approach)
+- [Safety Checks](#safety-checks)
+- [Key Results](#key-results)
+- [Tools](#tools)
+- [Notes](#notes)
+
 ## Approach
 - Built and converged a full amine-based AGRU flowsheet in Aspen HYSYS®.
 - Calibrated the CO₂ tray efficiencies so the absorber matches industrial sour gas absorber performance with DEA/MDEA blends.
