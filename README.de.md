@@ -2,6 +2,17 @@
 
 # Simulation und Optimierung der aminbasierten CO₂-Abtrennungsanlage (AGRU, Einheit 28) in einer Erdgasaufbereitungsanlage mit Aspen HYSYS® (Rhourde-Nouss, Südosten Algeriens)
 
+## Inhalt
+
+- [Übersicht](#übersicht)
+- [Zielsetzung](#zielsetzung)
+- [Fließbild](#fließbild)
+- [Vorgehensweise](#vorgehensweise)
+- [Sicherheitsprüfungen](#sicherheitsprüfungen)
+- [Wichtigste Ergebnisse](#wichtigste-ergebnisse)
+- [Tools](#tools)
+- [Anmerkungen](#anmerkungen)
+
 ## Übersicht
 Anhand des anlagenspezifischen Datenblatts wurde ein vollständiges HYSYS®-basiertes numerisches Modell der CO₂-Abtrennungsanlage (AGRU) von Rhourde-Nouss (Südosten Algeriens) entwickelt, die Teil einer zentralen Aufbereitungsanlage (Central Processing Facility) für die Erdgasbehandlung ist.
 
