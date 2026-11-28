@@ -2,6 +2,17 @@
 
 # Acid Gas Removal Unit (Amine-Based CO₂ Removal Unit (Unit 28)) Simulation and Optimization in a Natural Gas Processing Facility on Aspen HYSYS® (Rhourde-Nouss, Southeastern of Algeria)
 
+## Contents
+
+- [Overview](#overview)
+- [Objective](#objective)
+- [Floswheet](#flowsheet)
+- [Approach](#approach)
+- [Safety Checks](#safety-checks)
+- [Key Results](#key-results)
+- [Tools](#tools)
+- [Notes](#notes)
+
 ## Overview
 A complete HYSYS®-based numerical model was developed for the Acid Gas Removal Unit of Rhourde-Nouss's (Southeastern Algeria) in a Central Processing Facility for Natural Gas treatment using unit's specific datasheet.
 
@@ -14,17 +25,6 @@ Meet the 2 mol% CO₂ sales gas specification at the Rhourde Nouss Central Proce
   <br>
   <em>Figure 1: Rhourde-Nouss's Solved and Optimized Acid Gas Removal Unit Flowsheet.</em>
 </p>
-
-## Contents
-
-- [Overview](#overview)
-- [Objective](#objective)
-- [Floswheet](#flowsheet)
-- [Approach](#approach)
-- [Safety Checks](#safety-checks)
-- [Key Results](#key-results)
-- [Tools](#tools)
-- [Notes](#notes)
 
 ## Approach
 - Built and converged a full amine-based AGRU flowsheet in Aspen HYSYS®.
