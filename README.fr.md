@@ -2,6 +2,16 @@
 
 # Simulation et optimisation de l'unité de décarbonatation aux amines (Unité 28) dans une installation de traitement du gaz naturel avec Aspen HYSYS® (Rhourde-Nouss, Sud-Est de l'Algérie)
 
+## Contenu
+
+- [Aperçu](#aperçu)
+- [Objectif](#objectif)
+- [Schéma de procédé](#schéma-de-procédé)
+- [Approche](#approche)
+- [Contrôles de sécurité](#contrôles-de-sécurité)
+- [Résultats clés](#résultats-clés)
+- [Remarques](#remarques)
+
 ## Aperçu
 Un modèle numérique complet basé sur HYSYS® a été développé pour l'unité de décarbonatation (AGRU) de Rhourde-Nouss (Sud-Est de l'Algérie), située dans une installation centrale de traitement (Central Processing Facility) du gaz naturel, à partir de la fiche technique propre à l'unité.
 
